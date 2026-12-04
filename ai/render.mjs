@@ -179,7 +179,7 @@ const page = `${hero}
                 </div>
             </section>`;
 
-// The home page's "Currently Building" copy is hand-written in index.html;
+// The home page's "Currently Working On" copy is hand-written in index.html;
 // only this link and its numbers are generated.
 const teaser = `<p class="ai__more">
                         <a class="link-out" href="/how-i-use-ai/">
